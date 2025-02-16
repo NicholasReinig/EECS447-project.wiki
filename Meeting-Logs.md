@@ -1,5 +1,4 @@
-
-***
+# Template
 This is a dedicated meeting log for the project. Record the following details for every meeting:
 
 1. Date: The date of the meeting.
@@ -15,4 +14,3 @@ This is a dedicated meeting log for the project. Record the following details fo
 6. Tasks Allocated: List specific tasks assigned to each team member, including deadlines.
 
 7. Task Completion Confirmation: Starting from the second meeting, confirm whether each team member completed the tasks allocated to them in previous meetings. Record the status of each task (e.g., completed, in progress, not started) and any relevant comments or updates. Such details in the meeting log provide visibility into the project's progress for both the team members and the instructor and TAs.
-***
