@@ -50,17 +50,17 @@
   **Computing Platforms**: Windows, Linux  
   **Programming Languages**: Python, JavaScript, C/C++  
 
-## QA & Testing Lead - [Name]  
+## QA & Testing Lead - Dylan O'Brien  
   - Develops test cases and ensures system reliability.  
   - Manages bug tracking and quality assurance.  
 
-  **Email**: [Email]  
+  **Email**: dylanob@ku.edu
   **Availability**:  
-  - Monday, Wednesday, Friday: [Time]  (you can change the format if you need to)  
-  - Tuesday, Thursday: [Time]  
+  - Monday, Wednesday, Friday: 9:00AM-5:00PM(MW), 9:00AM-2:00PM(F)
+  - Tuesday, Thursday: [Time]  11:00AM-1:00PM, 3:00-5:00PM
 
-  **Computing Platforms**: [List platforms]  
-  **Programming Languages**: [List languages]  
+  **Computing Platforms**: Windows, Linux  
+  **Programming Languages**: Python, JavaScript, C/C++
 
 ## Project Manager - [Name]  
   - Maintains meeting logs and prepares project documentation.  
