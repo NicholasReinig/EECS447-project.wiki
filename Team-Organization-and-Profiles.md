@@ -65,11 +65,13 @@
 ## Project Manager - Ted Athon
   - Maintains meeting logs and prepares project documentation.  
   - Generates reports for system analytics and progress tracking.  
+  - Takes minutes on meetings and ensures project is running smoothly.
 
-  **Email**: [Email]  
+  **Email**: tdathon@ku.edu
   **Availability**:  
-  - Monday, Wednesday, Friday: [Time]  (you can change the format if you need to)  
-  - Tuesday, Thursday: [Time]  
+  - Wednesday after 2 PM
+  - Tuesday, Thursday between 11:30 AM and 12:30 PM
+  - Tuesday, Thursday between 2:45 PM and 3:45 PM
 
-  **Computing Platforms**: [List platforms]  
-  **Programming Languages**: [List languages]  
+  **Computing Platforms**: Debian, Windows 11 
+  **Programming Languages**: PHP (laravel), Typescript (angular), MySQL, Python, C, C++, Lua, JavaScript
