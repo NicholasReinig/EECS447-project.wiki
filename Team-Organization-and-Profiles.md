@@ -12,17 +12,17 @@
   **Computing Platforms**: Linux, Windows, Supabase  
   **Programming Languages**: Python, JavaScript, React  
 
-## Database Architect - [Name]  
+## Database Architect - Divit Kannan  
   - Designs and manages the database schema.  
   - Ensures normalization and oversees SQL query optimization.  
 
-  **Email**: [Email]  
+  **Email**: dkannan@ku.edu  
   **Availability**:  
-  - Monday, Wednesday, Friday: [Time]  (you can change the format if you need to)  
-  - Tuesday, Thursday: [Time]  
+  - Monday, Wednesday, Friday: 10:00 AM - 2:00 PM, 3:00 PM - 5:00 PM  (you can change the format if you need to)  
+  - Tuesday, Thursday: 11:00 AM - 1:00 PM, 2:00 PM -  5:00 PM
 
-  **Computing Platforms**: [List platforms]  
-  **Programming Languages**: [List languages]  
+  **Computing Platforms**: Linux, Windows  
+  **Programming Languages**: Python, JavaScript, React, C, C++  
 
 ## Backend Developer - Andrew Ward
   - Implements business logic, database interactions, and server-side functions.  
