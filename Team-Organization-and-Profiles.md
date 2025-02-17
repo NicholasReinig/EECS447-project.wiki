@@ -47,7 +47,7 @@
   - Monday, Wednesday, Friday: 1:00 - 5:00 PM  
   - Tuesday, Thursday: 11:00 AM - 1:00 PM, 3:00 - 5:00 PM  
 
-  **Computing Platforms**: Windows, Linux
+  **Computing Platforms**: Windows, Linux  
   **Programming Languages**: Python, JavaScript, C/C++  
 
 ## QA & Testing Lead - [Name]  
