@@ -62,7 +62,7 @@
   **Computing Platforms**: Windows, Linux  
   **Programming Languages**: Python, JavaScript, C/C++
 
-## Project Manager - [Name]  
+## Project Manager - Ted Athon
   - Maintains meeting logs and prepares project documentation.  
   - Generates reports for system analytics and progress tracking.  
 
