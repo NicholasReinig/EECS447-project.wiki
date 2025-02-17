@@ -12,8 +12,6 @@
   **Computing Platforms**: Linux, Windows, Supabase  
   **Programming Languages**: Python, JavaScript, React  
 
-
-
 ## Database Architect - [Name]  
   - Designs and manages the database schema.  
   - Ensures normalization and oversees SQL query optimization.  
@@ -25,8 +23,6 @@
 
   **Computing Platforms**: [List platforms]  
   **Programming Languages**: [List languages]  
-
----
 
 ## Backend Developer - Andrew Ward
   - Implements business logic, database interactions, and server-side functions.  
@@ -42,8 +38,6 @@
   **Computing Platforms**: Linux, MacOS, AWS  
   **Programming Languages**: C, C++, JavaScript, Python, Swift  
 
----
-
 ## Frontend Developer - Marcos Lepage  
   - Create graphical interface for clients.
   - Create graphical interface for library staff (tentative, may reduce to command line interface).
@@ -56,8 +50,6 @@
   **Computing Platforms**: VS Code, IntelliJ, Android Studio  
   **Programming Languages**: Python, JavaScript, C/C++  
 
----
-
 ## QA & Testing Lead - [Name]  
   - Develops test cases and ensures system reliability.  
   - Manages bug tracking and quality assurance.  
@@ -69,8 +61,6 @@
 
   **Computing Platforms**: [List platforms]  
   **Programming Languages**: [List languages]  
-
----
 
 ## Project Manager - [Name]  
   - Maintains meeting logs and prepares project documentation.  
