@@ -1,6 +1,4 @@
-# Team Organization and Profiles
-
-## Team Name: `SELECT * FROM Nerds`
+# Team Name: `SELECT * FROM Nerds`
 
 ## Team Roles & Responsibilities
 
