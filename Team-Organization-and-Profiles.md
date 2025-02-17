@@ -53,7 +53,7 @@
   **Email**: mlepage@ku.edu  
   **Availability**:  
   - Monday, Wednesday, Friday: 1:00 - 5:00 PM  
-  - Tuesday, Thursday: 3:00 - 5:00 PM  
+  - Tuesday, Thursday: 11:00 AM - 1:00 PM, 3:00 - 5:00 PM  
 
   **Computing Platforms**: VS Code, IntelliJ, Android Studio  
   **Programming Languages**: Python, JavaScript, C/C++  
