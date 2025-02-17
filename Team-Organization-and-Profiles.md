@@ -1,6 +1,6 @@
 # Team Name: `SELECT * FROM Nerds`
 
-## Team Roles & Responsibilities
+# Team Roles & Responsibilities
 
 - **Team Administrator (Project Lead)** - Nick Reinig  
   - Responsible for overall project coordination, communication, and task tracking.  
