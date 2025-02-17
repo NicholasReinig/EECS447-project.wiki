@@ -30,17 +30,19 @@
 
 ---
 
-- **Backend Developer** - [Name]  
+- **Backend Developer** - Andrew Ward
   - Implements business logic, database interactions, and server-side functions.  
   - Ensures proper API development and integration.  
 
-  **Email**: [Email]  
+  **Email**: andrew.ward@ku.edu
   **Availability**:  
-  - Monday, Wednesday, Friday: [Time]  (you can change the format if you need to)  
-  - Tuesday, Thursday: [Time]  
+  - Monday: 8:00AM - 11:00AM & 2:00PM - 6:00PM
+  - Tuesday, Thursday: 11:00AM - 1:00PM & 4:00PM - 6:00PM
+  - Wednesday: 4:00PM - 6:00PM
+  - Friday: 8:00AM - 11:00AM & 12:00AM - 6:00PM
 
-  **Computing Platforms**: [List platforms]  
-  **Programming Languages**: [List languages]  
+  **Computing Platforms**: Linux, MacOS, AWS 
+  **Programming Languages**: C, C++, JavaScript, Python, Swift
 
 ---
 
