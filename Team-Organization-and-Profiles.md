@@ -34,7 +34,7 @@
   - Implements business logic, database interactions, and server-side functions.  
   - Ensures proper API development and integration.  
 
-  **Email**: andrew.ward@ku.edu
+  **Email**: andrew.ward@ku.edu  
   **Availability**:  
   - Monday: 8:00AM - 11:00AM & 2:00PM - 6:00PM
   - Tuesday, Thursday: 11:00AM - 1:00PM & 4:00PM - 6:00PM
