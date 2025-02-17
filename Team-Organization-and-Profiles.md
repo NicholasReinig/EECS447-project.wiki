@@ -54,10 +54,10 @@
   - Develops test cases and ensures system reliability.  
   - Manages bug tracking and quality assurance.  
 
-  **Email**: dylanob@ku.edu
+  **Email**: dylanob@ku.edu  
   **Availability**:  
-  - Monday, Wednesday, Friday: 9:00AM-5:00PM(MW), 9:00AM-2:00PM(F)
-  - Tuesday, Thursday: [Time]  11:00AM-1:00PM, 3:00-5:00PM
+  - Monday, Wednesday, Friday: 9:00AM-5:00PM(MW), 9:00AM-2:00PM(F)  
+  - Tuesday, Thursday: [Time]  11:00AM-1:00PM, 3:00-5:00PM  
 
   **Computing Platforms**: Windows, Linux  
   **Programming Languages**: Python, JavaScript, C/C++
