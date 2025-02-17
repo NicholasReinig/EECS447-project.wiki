@@ -32,7 +32,7 @@ This is a dedicated meeting log for the project. Record the following details fo
 * **Andrew:** Complete member profile (due February 16, 2025)
 * **Divit:** Complete member profile (due February 16, 2025)
 * **Dylan:** Complete member profile (due February 16, 2025)
-* **Marcos:** Complete member profioe and Meeting Log (due February 16, 2025)
+* **Marcos:** Complete member profile and Meeting Log (due February 16, 2025)
 * **Nick:** Complete Vision/Scope Statements and GitHub Repository Management (due February 16, 2025)  
 * **Ted:** Complete member profile (due February 16, 2025)
 
