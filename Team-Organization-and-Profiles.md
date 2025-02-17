@@ -1,8 +1,6 @@
 # Team Name: `SELECT * FROM Nerds`
 
-# Team Roles & Responsibilities
-
-- **Team Administrator (Project Lead)** - Nick Reinig  
+## Team Administrator (Project Lead) - Nick Reinig  
   - Responsible for overall project coordination, communication, and task tracking.  
   - Ensures project deadlines are met and serves as the primary contact.  
 
@@ -16,7 +14,7 @@
 
 ---
 
-- **Database Architect** - [Name]  
+## Database Architect - [Name]  
   - Designs and manages the database schema.  
   - Ensures normalization and oversees SQL query optimization.  
 
@@ -30,7 +28,7 @@
 
 ---
 
-- **Backend Developer** - Andrew Ward
+## Backend Developer - Andrew Ward
   - Implements business logic, database interactions, and server-side functions.  
   - Ensures proper API development and integration.  
 
@@ -46,7 +44,7 @@
 
 ---
 
-- **Frontend Developer** - Marcos Lepage  
+## Frontend Developer - Marcos Lepage  
   - Create graphical interface for clients.
   - Create graphical interface for library staff (tentative, may reduce to command line interface).
 
@@ -60,7 +58,7 @@
 
 ---
 
-- **QA & Testing Lead** - [Name]  
+## QA & Testing Lead - [Name]  
   - Develops test cases and ensures system reliability.  
   - Manages bug tracking and quality assurance.  
 
@@ -74,7 +72,7 @@
 
 ---
 
-- **Project Manager** - [Name]  
+## Project Manager - [Name]  
   - Maintains meeting logs and prepares project documentation.  
   - Generates reports for system analytics and progress tracking.  
 
