@@ -41,8 +41,8 @@
   - Wednesday: 4:00PM - 6:00PM
   - Friday: 8:00AM - 11:00AM & 12:00AM - 6:00PM
 
-  **Computing Platforms**: Linux, MacOS, AWS. 
-  **Programming Languages**: C, C++, JavaScript, Python, Swift
+  **Computing Platforms**: Linux, MacOS, AWS  
+  **Programming Languages**: C, C++, JavaScript, Python, Swift  
 
 ---
 
