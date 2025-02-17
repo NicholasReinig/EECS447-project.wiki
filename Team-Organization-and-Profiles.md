@@ -12,7 +12,7 @@
   **Computing Platforms**: Linux, Windows, Supabase  
   **Programming Languages**: Python, JavaScript, React  
 
----
+
 
 ## Database Architect - [Name]  
   - Designs and manages the database schema.  
