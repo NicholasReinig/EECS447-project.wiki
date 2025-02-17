@@ -73,5 +73,5 @@
   - Tuesday, Thursday between 11:30 AM and 12:30 PM
   - Tuesday, Thursday between 2:45 PM and 3:45 PM
 
-  **Computing Platforms**: Debian, Windows 11 
+  **Computing Platforms**: Debian, Windows 11
   **Programming Languages**: PHP (laravel), Typescript (angular), MySQL, Python, C, C++, Lua, JavaScript
