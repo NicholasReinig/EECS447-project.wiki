@@ -58,7 +58,7 @@ This is a dedicated meeting log for the project. Record the following details fo
 * **Divit:** Complete member profile (due February 16, 2025)
 * **Dylan:** Complete member profile (due February 16, 2025)
 * **Marcos:** Complete member profile and Meeting Log (due February 16, 2025)
-* **Nick:** Complete Requirements section by February 28, to enable further review by team members before submission on March 2nd
+* **Nick:** Complete Requirements section by February 28, to enable further review by team members before submission on March 2nd (due February 28, March 2, 2025)
 * **Ted:** Complete member profile (due February 16, 2025)
 
 **Task Completion Confirmation**: N/A (starting second meeting)
