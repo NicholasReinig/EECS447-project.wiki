@@ -40,7 +40,7 @@ This is a dedicated meeting log for the project. Record the following details fo
 
 **Follow-Up Actions:** Schedule the next meeting for February 20, 2025, at 3:00 PM to go over Project Part 2: Database Requirements.
 
-#2/27
+# 2/27
 
 **Date:** February 27, 2025  
 
