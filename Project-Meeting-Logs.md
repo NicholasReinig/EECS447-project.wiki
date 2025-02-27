@@ -39,3 +39,28 @@ This is a dedicated meeting log for the project. Record the following details fo
 **Task Completion Confirmation**: N/A (starting second meeting)
 
 **Follow-Up Actions:** Schedule the next meeting for February 20, 2025, at 3:00 PM to go over Project Part 2: Database Requirements.
+
+#2/27
+
+**Date:** February 27, 2025  
+
+**Time:** 2:15 - 3:00 PM  
+
+**Location:** Eaton
+
+**Objective:** Establish assignments for Project Part 2: Database Requirements
+
+**Team Members Present:** Andrew, Divit, Dylan, Marcos, Nick, Ted  
+
+**Tasks Allocated:**  
+
+* **Andrew:** Complete member profile (due February 16, 2025)
+* **Divit:** Complete member profile (due February 16, 2025)
+* **Dylan:** Complete member profile (due February 16, 2025)
+* **Marcos:** Complete member profile and Meeting Log (due February 16, 2025)
+* **Nick:** Complete Requirements section by February 28, to enable further review by team members before submission on March 2nd
+* **Ted:** Complete member profile (due February 16, 2025)
+
+**Task Completion Confirmation**: N/A (starting second meeting)
+
+**Follow-Up Actions:** Schedule the next meeting for February 20, 2025, at 3:00 PM to go over Project Part 2: Database Requirements.
